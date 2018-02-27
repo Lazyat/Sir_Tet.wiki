@@ -5,7 +5,7 @@
 **`git config --global user.email "email@example.com"`**
 
 ## Telecharger le projet avec son historique entier
-**`git clone [https://github.com/Lazyat/Sir_Tet.git]`**
+**`git clone https://github.com/Lazyat/Sir_Tet.git`**
 
 ## Lister tous les fichiers nouveaux ou modifiées et non 'commitées'
 **`git status`**
