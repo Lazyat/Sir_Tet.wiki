@@ -1,5 +1,3 @@
-# Commandes Git - Sir Tet
-
 ## Fixer le pseudo
 **`git config --global user.name "pseudo"`**
 
